@@ -1,0 +1,7 @@
+aiogram==3.24.0
+aiosqlite
+geopy
+requests
+spacy
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+python-dotenv
